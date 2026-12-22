@@ -146,8 +146,11 @@ export default function App() {
 
       <div className="columns">
         <form onSubmit={reset}>
-          <Choice legend="Units" name="units" value={units} onChange={setUnits}
-            options={{ metric: 'cm, kg', imperial: 'ft, lb' }} />
+          <div className="top-row">
+            <Choice legend="Units" name="units" value={units} onChange={setUnits}
+              options={{ metric: 'cm, kg', imperial: 'ft, lb' }} />
+            <button type="submit">Reset</button>
+          </div>
 
           <div className="measure">
             <span className="name">Height</span>
@@ -181,7 +184,6 @@ export default function App() {
               onChange={(e) => setKg(Number(e.target.value))} />
           </div>
 
-          <button type="submit">Reset</button>
         </form>
 
         <section>
@@ -206,8 +208,8 @@ export default function App() {
 
       <footer>
         <p>
-          For adults aged 20 and over. BMI is a quick screening number, not a diagnosis: it cannot tell muscle from fat
-          and does not apply during pregnancy. Talk to a doctor about what is right for you.
+          For adults aged 20 and over. BMI is a screening number, not a diagnosis: it cannot tell muscle from fat
+          and does not apply during pregnancy. Ask a doctor what is right for you.
         </p>
         <p>
           Asian Indian ranges follow the{' '}

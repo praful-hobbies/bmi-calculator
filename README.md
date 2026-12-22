@@ -2,6 +2,8 @@
 
 **Live site: https://praful-hobbies.github.io/bmi-calculator/**
 
+[![BMI calculator showing 22.5 on a yellow measuring tape](docs/screenshot.png)](https://praful-hobbies.github.io/bmi-calculator/)
+
 Shows your BMI on a measuring tape as you move the sliders, with the healthy weight range for your height.
 
 - Metric (cm, kg) and imperial (ft, lb) units
